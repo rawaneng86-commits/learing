@@ -1,0 +1,236 @@
+/*Dark mode*/
+.dark {
+  background: linear-gradient(135deg, #1b1b1b, #333);
+  color: #fff;
+}
+.dark .fixed-secreen-home{
+    background-color: black;
+   
+}
+.dark .fixed-secreen-home p{
+    color: #f77022;
+
+}
+.dark .mode-btn{
+    color: black;
+}
+
+.dark .navbar-toggler-icon {
+    filter: invert(1); 
+}
+.dark .nav-sec{
+    background-color: black !important;
+    color: white !important;
+    border-bottom: 1px solid #0c0c0c ;
+}
+.dark .nav-sec button a{
+    text-decoration: none;
+    background: none;
+    color:white ;
+}
+.dark .navbar-expand-lg .navbar-nav .nav-link {
+    color: white;
+}
+.dark .navbar-expand-lg .navbar-nav .nav-link:hover,
+.navbar-expand-lg .navbar-nav .nav-link:focus {
+    background: #FF9500;
+    
+
+
+}
+.dark .active{
+ background: #FF9500;
+}
+/*hero-sec*/
+.dark .hero-section .container .top-p{
+   background-color:black ;
+}
+.dark .sec-cards .cards{
+    background-color: black;
+}
+.dark .sec-cards .cards .card{
+    background-color: #262626;
+}
+
+/*sec-4*/
+.dark .content-left button{
+    background-color: black;
+    border: none;
+    a{
+        color: white;
+    }
+    
+}
+.dark .sec-4 .content{
+    background-color: #262626;
+    color: rgb(153, 149, 149);
+}
+.dark .sec-4 .content h1{
+    color: rgb(165, 158, 158);
+}
+.dark .sec-4 .content .icon{
+    background-color: rgb(153, 149, 149);
+    border: none;
+}
+.dark .sec-4 .content h3,
+.dark .sec-4 .content  h3{
+    color: rgb(153, 149, 149);
+}
+/*sec-5*/
+ .dark .sec-5 .content,
+ .dark .sec-6 .content{
+background-color: #262626;
+color: rgb(153, 149, 149);
+}
+.dark .sec-5 .content .content-up button,
+.dark .sec-5 .content .btn{
+    background-color: black;
+    color: rgb(153, 149, 149);
+    border: none;
+    a{
+        color: rgb(153, 149, 149);
+    }
+}
+/*sec-6*/
+.dark .sec-6 .content .content-down{
+    background-color: #1f1e1e;
+}
+.dark .sec-6 .content .content-down button{
+    background-color: black;
+    color: rgb(153, 149, 149);
+    border: none;
+}
+
+/*sec-7*/
+.dark .sec-7 .content-left{
+    background-color: black;
+    color: white;
+    a{
+        color: white;
+    }
+}
+.dark .sec-7 .active{
+        color: white;
+        background-color: #FF9500;
+    
+}
+.dark #btn-monthly,
+.dark #btn-yearly{
+    color: white !important;
+}
+.dark .sec-7 .content{
+    background-color: #262626;
+    color: #262626;
+}
+.dark .sec-7 .content .content-up{
+    color: white;
+}
+/*secc-8*/
+.dark .sec-8 .content-r{
+    color: #262626;
+}
+/*footer*/
+.dark footer{
+    background-color: #262626;
+}
+.dark footer i{
+    color: white;
+}
+.dark .foot-up .foot-left a{
+    color: white;
+}
+.dark .foot-up .div-3 .icon i{
+    color: #262626;
+}
+/*-----------courses-page---------------*/
+.dark .sec-11 .content-left h2{
+    color: white !important;
+}
+.dark .sec-12 .div-up .up .up-right{
+    color: #262626;
+}
+.dark .sec-12 .div-down{
+    border: 1px solid #262626;
+}
+.dark .sec-12 .div-down .up {
+    color: #262626;
+}
+.dark .sec-12 .div-down .down{
+    background-color: #262626;
+    h1,
+    p{
+         color: white;
+    }
+   
+}
+/*-----------------about-page------------------*/
+.dark .sec-cards .content-up h1,
+.dark .sec-cards .content-up p{
+    color: white;
+}
+/* .dark .sec-final .img-dark{
+    display: block;
+} */
+.dark .sec-final .img-light{
+    display: none;
+}
+
+/*-----------contact-page--------------*/
+.dark .contact-sec {
+    background-color: black;
+    color: white;
+}
+.dark .contact-sec .contact-right{
+    border-right: 1px solid #262626;
+
+}
+
+.dark .contact-sec .contact-left .icon,
+.dark .contact-sec .contact-left .icons{
+    color: white;
+    background-color: #262626;
+}
+.dark .contact-sec .contact-left .icons{
+    padding:5px;
+    margin-bottom: 20px;
+}
+
+.dark .contact-sec .contact-right .up-sec .input-group label,
+.contact-sec .contact-right .down-sec .input-group label{
+color: white;
+
+}
+
+/*------Couers1-------*/
+.dark .content-sec .card-body .card{
+    background-color: #262626;
+   
+    h4{
+        color: white;
+    }
+}
+.dark .content-sec .card-body .card .card-left p{
+    color: white;
+}
+
+
+/*------------------login-------------------*/
+.dark header .nav-sec button a{
+    color: white !important;
+}
+
+.dark .login-sec .child-1 .up h1,
+.dark .login-sec .child-1 .up p,
+.dark .signUp-sec .child-1 .up h1,
+.dark .signUp-sec .child-1 .up p{
+    color: white;
+}
+.owl-nav button i{
+    color: #262626;
+}
+
+
+/**/
+.dark  .sec-reset-pass{
+  background: linear-gradient(135deg, #1b1b1b, #333);
+}
